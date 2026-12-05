@@ -508,6 +508,34 @@ h3 {
   gap: 1.25rem;
 }
 
+.map {
+  margin-top: 2.5rem;
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  height: min(420px, 70vw);
+  min-height: 280px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--ink);
+}
+
+.map figcaption {
+  margin-top: 0.85rem;
+}
+
+.map a {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.map a:hover {
+  color: var(--orange);
+}
+
 .form-note {
   color: var(--muted);
   font-size: 0.92rem;
